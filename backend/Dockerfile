@@ -1,0 +1,19 @@
+# syntax=docker/dockerfile:1
+FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+
+WORKDIR /app
+
+# Install dependencies first for better layer caching.
+COPY pyproject.toml uv.lock* ./
+RUN uv sync --no-install-project --no-dev
+
+# Copy application source.
+COPY app ./app
+
+# Install the project itself (metadata only; package=false).
+RUN uv sync --no-dev
+
+ENV PATH="/app/.venv/bin:$PATH"
+EXPOSE 8000
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
