@@ -1,0 +1,15 @@
+Lena (00:02): Welcome to the retro for yesterday's API outage. Goal is a timeline and action items, no blame.
+Raj (00:11): I'll start with the timeline. At 14:02 our error rate spiked to 100% on the orders service.
+Lena (00:22): What was the trigger?
+Raj (00:26): A config change removed a required environment variable in production. The service crash-looped on startup.
+Tom (00:37): Detection was slow — the alert didn't fire until 14:11, nine minutes in.
+Lena (00:45): Why the delay?
+Tom (00:48): The alert threshold was set to a five-minute rolling average, so a total outage still took time to cross it.
+Raj (00:59): Recovery was fast once we found it. We rolled back the config at 14:18 and the service recovered by 14:20.
+Lena (01:10): So eighteen minutes total. Let's capture decisions and actions. First decision: config changes to production now require a second reviewer.
+Tom (01:22): Agreed. I'll update the deploy pipeline to enforce two approvals on prod config changes.
+Lena (01:31): Second, we need faster detection. Raj, can you add a startup health check that pages immediately on crash-loop?
+Raj (01:41): Yes, I'll add a crash-loop alert with no averaging window by end of week.
+Lena (01:49): Third, let's add the missing environment variable to our config validation so a missing value fails the deploy, not the runtime.
+Tom (01:59): I can take that — I'll add a pre-deploy config schema check.
+Lena (02:08): Great work everyone. Key themes were slow alerting and unguarded config changes. I'll write up the postmortem and share it today.

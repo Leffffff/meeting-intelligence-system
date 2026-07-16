@@ -1,0 +1,15 @@
+[00:03] Sarah: Thanks for joining. The agenda today is the Q3 launch plan for the reporting feature.
+[00:14] Mike: Before we dive in — I think we should postpone the public launch by two weeks. The export pipeline isn't stable yet.
+[00:27] Sarah: That's a big call. What's the risk if we ship on the original date?
+[00:35] Mike: Intermittent failures on large exports. We've seen a 4% error rate in staging.
+[00:46] Aisha: I agree with Mike. A 4% failure rate on a headline feature would generate a lot of support tickets.
+[00:58] Sarah: Okay. Let's make the decision: we postpone the public launch to July 28th, and we do a limited beta with five design-partner customers first.
+[01:14] Mike: I can own the beta rollout. I'll reach out to the design partners this week.
+[01:22] Aisha: I'll put together the beta feedback survey by Friday.
+[01:30] Sarah: Good. We also need to decide on pricing for the reporting add-on.
+[01:38] Aisha: My recommendation is to bundle it into the Pro tier rather than charge separately — it drives upgrades.
+[01:49] Mike: I lean the same way. Separate pricing adds billing complexity we don't need yet.
+[02:01] Sarah: Agreed, let's bundle it into Pro for launch and revisit standalone pricing next quarter.
+[02:12] Sarah: Last topic — the marketing site. Who's coordinating with the marketing team?
+[02:19] Aisha: I'll set up a sync with marketing to align the launch messaging with the new date.
+[02:27] Sarah: Perfect. Let's wrap. I'll send notes and the updated timeline after this.

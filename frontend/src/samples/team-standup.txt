@@ -1,0 +1,15 @@
+[00:00:04] Priya: Morning everyone, let's keep this quick. Dev, where are we on the checkout refactor?
+[00:00:12] Dev: Almost done. The payment split logic is merged, I just need to wire up the new error states today.
+[00:00:25] Priya: Great. Any blockers?
+[00:00:29] Dev: One — I need the updated Stripe test keys from Ops, mine expired over the weekend.
+[00:00:38] Priya: Noted. Marco, can you get Dev fresh test keys by end of day?
+[00:00:44] Marco: Yep, I'll send them over this morning.
+[00:00:49] Priya: Perfect. Sofia, how's the mobile nav rework?
+[00:00:55] Sofia: Design is signed off. I started the implementation yesterday, should have a PR up by Thursday.
+[00:01:07] Priya: Any risk to the Thursday date?
+[00:01:11] Sofia: Only if the icon set from the design team slips. I'll ping them today to confirm.
+[00:01:20] Priya: Okay. Two decisions from me: we're pushing the analytics dashboard to next sprint so we can focus on checkout, and we'll do a mid-sprint demo on Wednesday afternoon.
+[00:01:34] Dev: Works for me.
+[00:01:36] Sofia: Sounds good.
+[00:01:39] Marco: I'll book the demo room and send a calendar invite.
+[00:01:45] Priya: Thanks all. Let's regroup tomorrow, same time.
